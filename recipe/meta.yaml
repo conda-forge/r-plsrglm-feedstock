@@ -1,4 +1,4 @@
-{% set version = "1.7.0" %}
+{% set version = "1.7.1" %}
 
 {% set posix = 'm2-' if win else '' %}
 package:
@@ -8,7 +8,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/plsRglm_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/plsRglm/plsRglm_{{ version }}.tar.gz
-  sha256: e1f2e8ceb62bcf5f01f9fea121b2c9eb0b053c08e77e2fae9aaba7ed5a4c3dc3
+  sha256: 835ac8f82bdbfea7b20324fef610ce8f65a099488048ffe8edbbbffd0fdd2399
 
 build:
   number: 0
